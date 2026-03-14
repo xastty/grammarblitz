@@ -1,0 +1,1460 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GrammarBlitz - Master English Grammar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        /* Loading Screen Styles - From Uiverse.io by Nawsome */
+        .loadingspinner {
+            --square: 26px;
+            --offset: 30px;
+            --duration: 2.4s;
+            --delay: 0.2s;
+            --timing-function: ease-in-out;
+            --in-duration: 0.4s;
+            --in-delay: 0.1s;
+            --in-timing-function: ease-out;
+            width: calc( 3 * var(--offset) + var(--square));
+            height: calc( 2 * var(--offset) + var(--square));
+            padding: 0px;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 10px;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .loadingspinner div {
+            display: inline-block;
+            background: darkorange;
+            border: none;
+            border-radius: 2px;
+            width: var(--square);
+            height: var(--square);
+            position: absolute;
+            padding: 0px;
+            margin: 0px;
+            font-size: 6pt;
+            color: black;
+        }
+
+        .loadingspinner #square1 {
+            left: calc( 0 * var(--offset) );
+            top: calc( 0 * var(--offset) );
+            animation: square1 var(--duration) var(--delay) var(--timing-function) infinite,
+                       squarefadein var(--in-duration) calc(1 * var(--in-delay)) var(--in-timing-function) both;
+        }
+
+        .loadingspinner #square2 {
+            left: calc( 0 * var(--offset) );
+            top: calc( 1 * var(--offset) );
+            animation: square2 var(--duration) var(--delay) var(--timing-function) infinite,
+                      squarefadein var(--in-duration) calc(1 * var(--in-delay)) var(--in-timing-function) both;
+        }
+
+        .loadingspinner #square3 {
+            left: calc( 1 * var(--offset) );
+            top: calc( 1 * var(--offset) );
+            animation: square3 var(--duration) var(--delay) var(--timing-function) infinite,
+                       squarefadein var(--in-duration) calc(2 * var(--in-delay)) var(--in-timing-function) both;
+        }
+
+        .loadingspinner #square4 {
+            left: calc( 2 * var(--offset) );
+            top: calc( 1 * var(--offset) );
+            animation: square4 var(--duration) var(--delay) var(--timing-function) infinite,
+                       squarefadein var(--in-duration) calc(3 * var(--in-delay)) var(--in-timing-function) both;
+        }
+
+        .loadingspinner #square5 {
+            left: calc( 3 * var(--offset) );
+            top: calc( 1 * var(--offset) );
+            animation: square5 var(--duration) var(--delay) var(--timing-function) infinite,
+                       squarefadein var(--in-duration) calc(4 * var(--in-delay)) var(--in-timing-function) both;
+        }
+
+        @keyframes square1 {
+            0% { left: calc( 0 * var(--offset) ); top: calc( 0 * var(--offset) ); }
+            8.333% { left: calc( 0 * var(--offset) ); top: calc( 1 * var(--offset) ); }
+            100% { left: calc( 0 * var(--offset) ); top: calc( 1 * var(--offset) ); }
+        }
+
+        @keyframes square2 {
+            0% { left: calc( 0 * var(--offset) ); top: calc( 1 * var(--offset) ); }
+            8.333% { left: calc( 0 * var(--offset) ); top: calc( 2 * var(--offset) ); }
+            16.67% { left: calc( 1 * var(--offset) ); top: calc( 2 * var(--offset) ); }
+            25.00% { left: calc( 1 * var(--offset) ); top: calc( 1 * var(--offset) ); }
+            83.33% { left: calc( 1 * var(--offset) ); top: calc( 1 * var(--offset) ); }
+            91.67% { left: calc( 1 * var(--offset) ); top: calc( 0 * var(--offset) ); }
+            100% { left: calc( 0 * var(--offset) ); top: calc( 0 * var(--offset) ); }
+        }
+
+        @keyframes square3 {
+            0%, 100% { left: calc( 1 * var(--offset) ); top: calc( 1 * var(--offset) ); }
+            16.67% { left: calc( 1 * var(--offset) ); top: calc( 1 * var(--offset) ); }
+            25.00% { left: calc( 1 * var(--offset) ); top: calc( 0 * var(--offset) ); }
+            33.33% { left: calc( 2 * var(--offset) ); top: calc( 0 * var(--offset) ); }
+            41.67% { left: calc( 2 * var(--offset) ); top: calc( 1 * var(--offset) ); }
+            66.67% { left: calc( 2 * var(--offset) ); top: calc( 1 * var(--offset) ); }
+            75.00% { left: calc( 2 * var(--offset) ); top: calc( 2 * var(--offset) ); }
+            83.33% { left: calc( 1 * var(--offset) ); top: calc( 2 * var(--offset) ); }
+            91.67% { left: calc( 1 * var(--offset) ); top: calc( 1 * var(--offset) ); }
+        }
+
+        @keyframes square4 {
+            0% { left: calc( 2 * var(--offset) ); top: calc( 1 * var(--offset) ); }
+            33.33% { left: calc( 2 * var(--offset) ); top: calc( 1 * var(--offset) ); }
+            41.67% { left: calc( 2 * var(--offset) ); top: calc( 2 * var(--offset) ); }
+            50.00% { left: calc( 3 * var(--offset) ); top: calc( 2 * var(--offset) ); }
+            58.33% { left: calc( 3 * var(--offset) ); top: calc( 1 * var(--offset) ); }
+            100% { left: calc( 3 * var(--offset) ); top: calc( 1 * var(--offset) ); }
+        }
+
+        @keyframes square5 {
+            0% { left: calc( 3 * var(--offset) ); top: calc( 1 * var(--offset) ); }
+            50.00% { left: calc( 3 * var(--offset) ); top: calc( 1 * var(--offset) ); }
+            58.33% { left: calc( 3 * var(--offset) ); top: calc( 0 * var(--offset) ); }
+            66.67% { left: calc( 2 * var(--offset) ); top: calc( 0 * var(--offset) ); }
+            75.00% { left: calc( 2 * var(--offset) ); top: calc( 1 * var(--offset) ); }
+            100% { left: calc( 2 * var(--offset) ); top: calc( 1 * var(--offset) ); }
+        }
+
+        @keyframes squarefadein {
+            0% { transform: scale(0.75); opacity: 0.0; }
+            100% { transform: scale(1.0); opacity: 1.0; }
+        }
+
+        .fade-out {
+            animation: fadeOut 0.5s ease-out forwards;
+        }
+
+        @keyframes fadeOut {
+            to { opacity: 0; }
+        }
+
+        /* Hero Gradient */
+        .hero-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-gradient::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: pulse 15s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(-10%, -10%) scale(1.1); }
+        }
+
+        /* Glass Card */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Neon Glow */
+        .neon-glow {
+            box-shadow: 0 0 20px rgba(102, 126, 234, 0.4),
+                        0 0 40px rgba(102, 126, 234, 0.2);
+        }
+
+        /* Floating Animation */
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+        }
+
+        /* Sparkle Effect */
+        .sparkle {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .sparkle::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255,255,255,0.15) 50%, transparent 70%);
+            transform: rotate(45deg);
+            animation: sparkle 3s ease-in-out infinite;
+        }
+
+        @keyframes sparkle {
+            0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+            100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+        }
+
+        /* Card Hover Effect */
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Topic Icon Styles */
+        .topic-icon {
+            font-size: 3rem;
+            transition: transform 0.3s ease;
+        }
+
+        .glass-card:hover .topic-icon {
+            transform: scale(1.2) rotate(5deg);
+        }
+
+        /* Slide In Animation */
+        .slide-in {
+            animation: slideIn 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Progress Bar Glow */
+        .progress-glow {
+            box-shadow: 0 0 20px rgba(102, 126, 234, 0.6),
+                        0 0 40px rgba(102, 126, 234, 0.4);
+        }
+
+        /* Option Button Styles */
+        .option-btn {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+        }
+
+        .option-btn:hover {
+            transform: translateX(10px);
+        }
+
+        .correct-answer {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            border-color: #10b981 !important;
+            color: white;
+            transform: scale(1.02);
+            box-shadow: 0 10px 30px rgba(16, 185, 129, 0.4);
+            animation: correctPulse 0.5s ease;
+        }
+
+        @keyframes correctPulse {
+            0%, 100% { transform: scale(1.02); }
+            50% { transform: scale(1.05); }
+        }
+
+        .wrong-answer {
+            background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+            border-color: #ef4444 !important;
+            color: white;
+            transform: scale(0.98);
+            box-shadow: 0 5px 20px rgba(239, 68, 68, 0.4);
+            animation: wrongShake 0.5s ease;
+        }
+
+        @keyframes wrongShake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-10px); }
+            75% { transform: translateX(10px); }
+        }
+
+        /* Score Animation */
+        .score-pop {
+            animation: scorePop 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        @keyframes scorePop {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.3); }
+            100% { transform: scale(1); }
+        }
+
+        /* Connection Status */
+        .connection-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 5px;
+            animation: connectionPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes connectionPulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .online { background-color: #10b981; }
+        .updating { background-color: #f59e0b; }
+        .offline { background-color: #ef4444; }
+
+        /* Fade animations */
+        .fade-in {
+            animation: fadeIn 0.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="/_sdk/element_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="min-h-full bg-gray-50"><!-- Splash Screen -->
+  <div id="splashScreen" class="fixed inset-0 hero-gradient flex flex-col items-center justify-center z-50">
+   <div class="text-center">
+    <div class="floating mb-8">
+     <div class="text-9xl mb-6">
+      📚
+     </div>
+     <h1 class="text-6xl font-bold text-white mb-4 neon-glow sparkle">GrammarBlitz</h1>
+     <p class="text-white/90 text-2xl font-light mb-2">Perfect Your Grammar Skills</p>
+     <p class="text-white/70 text-lg">Challenge yourself with instant feedback</p>
+    </div>
+    <div class="mt-12">
+     <div class="loadingspinner">
+      <div id="square1"></div>
+      <div id="square2"></div>
+      <div id="square3"></div>
+      <div id="square4"></div>
+      <div id="square5"></div>
+     </div>
+    </div>
+   </div>
+  </div><!-- Connection Status -->
+  <div class="fixed top-4 right-4 z-40">
+   <div id="connectionStatus" class="bg-white/5 backdrop-blur-sm rounded-full p-2 shadow-lg border border-white/10"><span id="wifiIcon" class="text-xl opacity-60">📶</span>
+   </div>
+  </div><!-- Main Container -->
+  <div class="min-h-full"><!-- Home Screen -->
+   <div id="homeScreen" class="hidden min-h-full hero-gradient p-6">
+    <div class="max-w-7xl mx-auto"><!-- Hero Header -->
+     <div class="text-center mb-12 slide-in">
+      <div class="floating mb-6">
+       <h1 class="text-5xl font-bold text-white mb-4 sparkle neon-glow">📚 GrammarBlitz</h1>
+      </div>
+      <p class="text-2xl text-white/95 mb-6 font-light">Read, Tap, Learn!</p>
+      <div class="glass-card rounded-full px-8 py-4 inline-block neon-glow">
+       <div class="text-white font-medium text-lg"><span class="text-yellow-300 font-bold" id="totalQuestions">120</span> Questions Ready • <span class="text-yellow-300 font-bold" id="totalTopics">6</span> Grammar Topics
+       </div>
+      </div>
+     </div><!-- Topic Selection Grid -->
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12"><!-- Verb Tenses Topic -->
+      <div class="glass-card rounded-3xl p-8 card-hover cursor-pointer sparkle" onclick="startTopicQuiz('Verb Tenses &amp; Forms')">
+       <div class="text-center">
+        <div class="topic-icon mb-4">
+         🕐
+        </div>
+        <h3 class="text-2xl font-bold text-white mb-3">Verb Tenses &amp; Forms</h3>
+        <p class="text-white/70 mb-4 text-sm" id="verbCount">Loading...</p>
+        <div class="bg-gradient-to-r from-blue-400 to-purple-400 text-white px-4 py-2 rounded-full text-xs font-bold">
+         Quick Quiz
+        </div>
+       </div>
+      </div><!-- Subject-Verb Agreement -->
+      <div class="glass-card rounded-3xl p-8 card-hover cursor-pointer sparkle" onclick="startTopicQuiz('Subject-Verb Agreement')">
+       <div class="text-center">
+        <div class="topic-icon mb-4">
+         🤝
+        </div>
+        <h3 class="text-2xl font-bold text-white mb-3">Subject-Verb Agreement</h3>
+        <p class="text-white/70 mb-4 text-sm" id="agreementCount">Loading...</p>
+        <div class="bg-gradient-to-r from-purple-400 to-pink-400 text-white px-4 py-2 rounded-full text-xs font-bold">
+         Quick Quiz
+        </div>
+       </div>
+      </div><!-- Punctuation -->
+      <div class="glass-card rounded-3xl p-8 card-hover cursor-pointer sparkle" onclick="startTopicQuiz('Punctuation Rules')">
+       <div class="text-center">
+        <div class="topic-icon mb-4">
+         📝
+        </div>
+        <h3 class="text-2xl font-bold text-white mb-3">Punctuation Rules</h3>
+        <p class="text-white/70 mb-4 text-sm" id="punctuationCount">Loading...</p>
+        <div class="bg-gradient-to-r from-pink-400 to-red-400 text-white px-4 py-2 rounded-full text-xs font-bold">
+         Quick Quiz
+        </div>
+       </div>
+      </div><!-- Sentence Structure -->
+      <div class="glass-card rounded-3xl p-8 card-hover cursor-pointer sparkle" onclick="startTopicQuiz('Sentence Structure')">
+       <div class="text-center">
+        <div class="topic-icon mb-4">
+         🏗️
+        </div>
+        <h3 class="text-2xl font-bold text-white mb-3">Sentence Structure</h3>
+        <p class="text-white/70 mb-4 text-sm" id="structureCount">Loading...</p>
+        <div class="bg-gradient-to-r from-green-400 to-blue-400 text-white px-4 py-2 rounded-full text-xs font-bold">
+         Quick Quiz
+        </div>
+       </div>
+      </div><!-- Word Choice -->
+      <div class="glass-card rounded-3xl p-8 card-hover cursor-pointer sparkle" onclick="startTopicQuiz('Word Choice &amp; Usage')">
+       <div class="text-center">
+        <div class="topic-icon mb-4">
+         💭
+        </div>
+        <h3 class="text-2xl font-bold text-white mb-3">Word Choice &amp; Usage</h3>
+        <p class="text-white/70 mb-4 text-sm" id="wordCount">Loading...</p>
+        <div class="bg-gradient-to-r from-yellow-400 to-orange-400 text-white px-4 py-2 rounded-full text-xs font-bold">
+         Quick Quiz
+        </div>
+       </div>
+      </div><!-- Modifiers -->
+      <div class="glass-card rounded-3xl p-8 card-hover cursor-pointer sparkle" onclick="startTopicQuiz('Modifiers &amp; Placement')">
+       <div class="text-center">
+        <div class="topic-icon mb-4">
+         🎯
+        </div>
+        <h3 class="text-2xl font-bold text-white mb-3">Modifiers &amp; Placement</h3>
+        <p class="text-white/70 mb-4 text-sm" id="modifierCount">Loading...</p>
+        <div class="bg-gradient-to-r from-indigo-400 to-purple-400 text-white px-4 py-2 rounded-full text-xs font-bold">
+         Quick Quiz
+        </div>
+       </div>
+      </div>
+     </div><!-- Mixed Mode Buttons -->
+     <div class="grid md:grid-cols-2 gap-6 mb-12">
+      <div class="glass-card rounded-3xl p-10 card-hover cursor-pointer neon-glow" onclick="promptPlayerName('quick')">
+       <div class="text-center">
+        <div class="text-6xl mb-4 floating">
+         ⚡
+        </div>
+        <h3 class="text-3xl font-bold text-white mb-3">Quick Game</h3>
+        <p class="text-white/80 mb-4 text-lg">10 random questions from all topics</p>
+        <div class="bg-white/20 text-white px-6 py-3 rounded-full font-medium">
+         ⏱️ ~3 minutes
+        </div>
+       </div>
+      </div>
+      <div class="glass-card rounded-3xl p-10 card-hover cursor-pointer neon-glow" onclick="promptPlayerName('marathon')">
+       <div class="text-center">
+        <div class="text-6xl mb-4 floating" style="animation-delay: -1s;">
+         🏃‍♂️
+        </div>
+        <h3 class="text-3xl font-bold text-white mb-3">Marathon Mode</h3>
+        <p class="text-white/80 mb-4 text-lg">All questions • Ultimate challenge</p>
+        <div class="bg-white/20 text-white px-6 py-3 rounded-full font-medium">
+         🏆 ~15 minutes
+        </div>
+       </div>
+      </div>
+     </div><!-- Leaderboard Section -->
+     <div class="glass-card rounded-3xl p-8 neon-glow mb-6">
+      <h3 class="text-3xl font-bold text-white mb-6 text-center flex items-center justify-center"><span class="text-4xl mr-3">🏆</span> Hall of Fame</h3>
+      <div class="grid md:grid-cols-2 gap-8">
+       <div>
+        <h4 class="text-xl font-bold text-white mb-4">⚡ Quick Game Champions</h4>
+        <div id="quickLeaderboard">
+         <div class="text-white/70 italic text-sm text-center">
+          No champions yet - be the first!
+         </div>
+        </div>
+       </div>
+       <div>
+        <h4 class="text-xl font-bold text-white mb-4">🏃‍♂️ Marathon Masters</h4>
+        <div id="marathonLeaderboard">
+         <div class="text-white/70 italic text-sm text-center">
+          No masters yet - claim your crown!
+         </div>
+        </div>
+       </div>
+      </div>
+     </div><!-- About & Feedback Section -->
+     <div class="grid md:grid-cols-2 gap-6">
+      <div class="glass-card rounded-3xl p-8 neon-glow"><button onclick="showAbout()" class="w-full flex items-center justify-center text-white hover:bg-white/10 transition-all duration-300 rounded-2xl p-4"> <span class="text-4xl mr-3">ℹ️</span> <h3 class="text-3xl font-bold">About</h3></button>
+      </div>
+      <div class="glass-card rounded-3xl p-8 neon-glow"><button onclick="showFeedback()" class="w-full flex items-center justify-center text-white hover:bg-white/10 transition-all duration-300 rounded-2xl p-4"> <span class="text-4xl mr-3">💬</span> <h3 class="text-3xl font-bold">Feedback</h3></button>
+      </div>
+     </div>
+    </div>
+   </div><!-- Game Screen -->
+   <div id="gameScreen" class="hidden min-h-full bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900"><!-- Game Header -->
+    <div class="bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 text-white p-6 shadow-2xl">
+     <div class="max-w-5xl mx-auto flex justify-between items-center"><button onclick="confirmExit()" class="glass-card px-4 py-3 rounded-xl hover:bg-white/20 transition-all duration-300 text-2xl"> ← </button>
+      <div class="text-center">
+       <div class="text-xs text-white/80 mb-1" id="gameMode">
+        Quick Game
+       </div>
+       <div class="font-bold text-base">
+        Question <span id="currentQuestion">1</span> of <span id="totalGameQuestions">10</span>
+       </div>
+      </div>
+      <div class="glass-card px-5 py-3 rounded-xl text-center">
+       <div class="text-xs text-white/80">
+        Score
+       </div>
+       <div class="font-bold text-3xl text-yellow-300" id="currentScore">
+        0
+       </div>
+      </div>
+     </div>
+    </div><!-- Progress Bar -->
+    <div class="bg-black/30 h-3 relative overflow-hidden">
+     <div id="progressBar" class="bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 h-full transition-all duration-500 progress-glow" style="width: 0%"></div>
+    </div><!-- Question Content -->
+    <div class="max-w-5xl mx-auto p-8">
+     <div class="slide-in"><!-- Topic Badge -->
+      <div class="mb-8 flex justify-between items-center"><span id="questionTopic" class="glass-card px-6 py-3 rounded-full text-white font-bold text-lg neon-glow"> Verb Tenses &amp; Forms </span>
+       <div id="timer" class="glass-card px-6 py-3 rounded-full text-white font-bold text-lg">
+        ⏱️ <span id="timeElapsed">0:00</span>
+       </div>
+      </div><!-- Question Card -->
+      <div class="glass-card rounded-3xl p-10 mb-10 neon-glow">
+       <h2 id="questionText" class="text-3xl font-bold text-white leading-relaxed">Loading question...</h2>
+      </div><!-- Options Grid -->
+      <div class="grid gap-5 mb-10"><button id="option0" class="option-btn glass-card hover:bg-white/20 border-2 border-white/30 rounded-2xl p-6 text-left"> <span class="font-bold text-yellow-300 text-xl mr-4">A)</span> <span class="text-white text-xl">Option A</span> </button> <button id="option1" class="option-btn glass-card hover:bg-white/20 border-2 border-white/30 rounded-2xl p-6 text-left"> <span class="font-bold text-yellow-300 text-xl mr-4">B)</span> <span class="text-white text-xl">Option B</span> </button> <button id="option2" class="option-btn glass-card hover:bg-white/20 border-2 border-white/30 rounded-2xl p-6 text-left"> <span class="font-bold text-yellow-300 text-xl mr-4">C)</span> <span class="text-white text-xl">Option C</span> </button> <button id="option3" class="option-btn glass-card hover:bg-white/20 border-2 border-white/30 rounded-2xl p-6 text-left"> <span class="font-bold text-yellow-300 text-xl mr-4">D)</span> <span class="text-white text-xl">Option D</span> </button>
+      </div><!-- Explanation Section -->
+      <div id="explanationSection" class="hidden glass-card border-l-4 border-green-400 rounded-2xl p-8 mb-8 neon-glow slide-in">
+       <div class="flex items-start"><span class="text-4xl mr-4">💡</span>
+        <div>
+         <h4 class="font-bold text-green-300 text-xl mb-3">Explanation</h4>
+         <p id="explanationText" class="text-white/90 text-lg leading-relaxed">This is where the explanation will appear...</p>
+        </div>
+       </div>
+      </div><!-- Next Button -->
+      <div class="text-center"><button id="nextButton" class="hidden bg-gradient-to-r from-green-500 to-blue-500 hover:from-green-600 hover:to-blue-600 text-white px-12 py-5 rounded-2xl font-bold text-xl transition-all duration-300 neon-glow shadow-2xl"> Next Question → </button>
+      </div>
+     </div>
+    </div>
+   </div><!-- Feedback Screen -->
+   <div id="feedbackScreen" class="hidden min-h-full bg-gradient-to-br from-indigo-900 via-purple-900 to-pink-900 p-6">
+    <div class="max-w-3xl mx-auto">
+     <div class="flex justify-between items-center mb-8 slide-in"><button onclick="goHome()" class="glass-card px-6 py-3 rounded-xl hover:bg-white/20 transition-all duration-300 font-medium text-white"> ← Back </button>
+      <h3 class="text-3xl font-bold text-white flex items-center gap-3">💬 Feedback</h3>
+      <div style="width: 100px;"></div>
+     </div><!-- Rating Card -->
+     <div class="glass-card rounded-3xl p-8 mb-6 neon-glow slide-in">
+      <div class="text-center">
+       <h4 class="text-3xl font-bold text-white mb-3 flex items-center justify-center gap-3">⭐ Rate GrammarBlitz</h4>
+       <p class="text-yellow-300 text-lg mb-6">Help us improve by sharing your experience!</p>
+       <div class="flex justify-center gap-2 sm:gap-4 mb-4" id="ratingStars"><span class="rating-star text-4xl sm:text-5xl md:text-6xl cursor-pointer transition-all duration-300 hover:scale-125 opacity-40" data-rating="1" onclick="setRating(1)">⭐</span> <span class="rating-star text-4xl sm:text-5xl md:text-6xl cursor-pointer transition-all duration-300 hover:scale-125 opacity-40" data-rating="2" onclick="setRating(2)">⭐</span> <span class="rating-star text-4xl sm:text-5xl md:text-6xl cursor-pointer transition-all duration-300 hover:scale-125 opacity-40" data-rating="3" onclick="setRating(3)">⭐</span> <span class="rating-star text-4xl sm:text-5xl md:text-6xl cursor-pointer transition-all duration-300 hover:scale-125 opacity-40" data-rating="4" onclick="setRating(4)">⭐</span> <span class="rating-star text-4xl sm:text-5xl md:text-6xl cursor-pointer transition-all duration-300 hover:scale-125 opacity-40" data-rating="5" onclick="setRating(5)">⭐</span>
+       </div>
+       <p id="ratingText" class="text-yellow-300 font-bold text-xl">Tap stars to rate</p>
+      </div>
+     </div><!-- Feedback Form Card -->
+     <div class="glass-card rounded-3xl p-8 neon-glow slide-in">
+      <h5 class="text-2xl font-bold text-white mb-6 flex items-center gap-3">💭 Share Your Thoughts</h5>
+      <form class="space-y-5" onsubmit="submitFeedback(event)">
+       <div><label for="feedbackName" class="block text-white font-medium mb-2">Your Name (Optional)</label> <input type="text" class="w-full px-4 py-3 rounded-xl bg-white/10 border-2 border-white/20 text-white placeholder-white/50 focus:outline-none focus:border-purple-400 transition-all" id="feedbackName" placeholder="Enter your name">
+       </div>
+       <div><label for="feedbackEmail" class="block text-white font-medium mb-2">Email (Optional)</label> <input type="email" class="w-full px-4 py-3 rounded-xl bg-white/10 border-2 border-white/20 text-white placeholder-white/50 focus:outline-none focus:border-purple-400 transition-all" id="feedbackEmail" placeholder="your.email@example.com">
+       </div>
+       <div><label for="feedbackType" class="block text-white font-medium mb-2">Feedback Type</label> <select class="w-full px-4 py-3 rounded-xl bg-white/10 border-2 border-white/20 text-white focus:outline-none focus:border-purple-400 transition-all" id="feedbackType"> <option value="general" class="bg-purple-900">General Feedback</option> <option value="bug" class="bg-purple-900">Bug Report</option> <option value="feature" class="bg-purple-900">Feature Request</option> <option value="improvement" class="bg-purple-900">Improvement Suggestion</option> <option value="compliment" class="bg-purple-900">Compliment</option> </select>
+       </div>
+       <div><label for="feedbackMessage" class="block text-white font-medium mb-2">Your Message</label> <textarea class="w-full px-4 py-3 rounded-xl bg-white/10 border-2 border-white/20 text-white placeholder-white/50 focus:outline-none focus:border-purple-400 transition-all resize-none" id="feedbackMessage" rows="5" placeholder="Tell us what you think about GrammarBlitz..." required></textarea>
+       </div><button type="submit" class="w-full bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 text-white py-4 rounded-xl font-bold text-lg transition-all duration-300 neon-glow flex items-center justify-center gap-3"> ✉️ Submit Feedback </button>
+      </form>
+     </div>
+    </div>
+   </div><!-- Results Screen -->
+   <div id="resultsScreen" class="hidden min-h-full bg-gradient-to-br from-green-400 via-blue-500 to-purple-600 flex items-center justify-center p-6">
+    <div class="max-w-3xl w-full">
+     <div class="glass-card rounded-3xl p-12 text-center neon-glow slide-in"><!-- Trophy Animation -->
+      <div class="mb-10">
+       <div id="resultEmoji" class="text-9xl mb-6 floating">
+        🎉
+       </div>
+       <h2 id="resultTitle" class="text-5xl font-bold text-white mb-4">Amazing Work!</h2>
+       <p id="resultSubtitle" class="text-white/90 text-2xl">You've completed the challenge</p>
+      </div><!-- Score Display -->
+      <div class="glass-card rounded-2xl p-10 mb-10 sparkle">
+       <div class="text-7xl font-bold text-yellow-300 mb-4"><span id="finalScore">8</span>/<span id="finalTotal">10</span>
+       </div>
+       <div class="text-3xl text-white font-bold mb-3"><span id="finalPercentage">80%</span> Correct
+       </div>
+       <div class="text-xl text-white/80">
+        ⏱️ Completed in <span id="finalTime">2:34</span>
+       </div>
+      </div><!-- Performance Message -->
+      <div class="mb-10">
+       <p id="performanceMessage" class="text-white/95 text-2xl leading-relaxed font-light">Excellent job! You have a solid grasp of English grammar.</p>
+      </div><!-- Action Buttons -->
+      <div class="space-y-5"><button onclick="retryQuiz()" class="w-full bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 text-white py-5 rounded-2xl font-bold text-xl transition-all duration-300 neon-glow"> ���� Try Again </button> <button onclick="goHome()" class="w-full glass-card hover:bg-white/20 text-white py-5 rounded-2xl font-bold text-xl transition-all duration-300"> 🏠 Back to Home </button>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <script>
+        // JSONBin Configuration
+        const JSONBIN_CONFIG = {
+            binId: '68edcacdd0ea881f40a190ab',
+            masterKey: '$2a$10$UGmdyOlSQV92dSv7werOTeGg.ZAH0vUbgpJYMwIeGTq3ytHaOJ6q2',
+            baseUrl: 'https://api.jsonbin.io/v3/b/'
+        };
+
+        // Game State
+        let allQuestions = [];
+        let currentGameQuestions = [];
+        let currentQuestionIndex = 0;
+        let score = 0;
+        let currentGameMode = 'quick';
+        let currentTopic = null;
+        let gameStartTime = 0;
+        let questionStartTime = 0;
+        let timerInterval = null;
+        let hasAnswered = false;
+        let playerName = '';
+
+        // Connection status
+        let isOnline = false;
+
+        // Initialize app
+        document.addEventListener('DOMContentLoaded', async function() {
+            await loadQuestions();
+            setTimeout(() => {
+                document.getElementById('splashScreen').classList.add('fade-out');
+                setTimeout(() => {
+                    document.getElementById('splashScreen').style.display = 'none';
+                    document.getElementById('homeScreen').classList.remove('hidden');
+                    document.getElementById('homeScreen').classList.add('fade-in');
+                }, 500);
+            }, 2000);
+        });
+
+        // Load questions from JSONBin
+        async function loadQuestions() {
+            updateConnectionStatus('updating');
+            
+            try {
+                const response = await fetch(`${JSONBIN_CONFIG.baseUrl}${JSONBIN_CONFIG.binId}/latest`, {
+                    headers: {
+                        'X-Master-Key': JSONBIN_CONFIG.masterKey
+                    }
+                });
+
+                if (response.ok) {
+                    const data = await response.json();
+                    allQuestions = data.record.questions || data.record || [];
+                    isOnline = true;
+                    updateConnectionStatus('online');
+                    console.log('✅ Questions loaded from JSONBin:', allQuestions.length);
+                } else {
+                    throw new Error('Failed to fetch from JSONBin');
+                }
+            } catch (error) {
+                console.error('❌ Error loading questions:', error);
+                isOnline = false;
+                updateConnectionStatus('offline');
+                allQuestions = [];
+            }
+
+            updateTopicCounts();
+            loadLeaderboards();
+        }
+
+        // Update connection status
+        function updateConnectionStatus(status) {
+            const wifiIcon = document.getElementById('wifiIcon');
+            
+            switch(status) {
+                case 'online':
+                    wifiIcon.style.filter = 'hue-rotate(90deg) saturate(2)'; // Green
+                    break;
+                case 'updating':
+                    wifiIcon.style.filter = 'hue-rotate(30deg) saturate(2)'; // Orange
+                    break;
+                case 'offline':
+                    wifiIcon.style.filter = 'hue-rotate(320deg) saturate(2)'; // Red
+                    break;
+            }
+        }
+
+        // Update topic counts
+        function updateTopicCounts() {
+            const topics = {
+                'Verb Tenses & Forms': 0,
+                'Subject-Verb Agreement': 0,
+                'Punctuation Rules': 0,
+                'Sentence Structure': 0,
+                'Word Choice & Usage': 0,
+                'Modifiers & Placement': 0
+            };
+
+            allQuestions.forEach(q => {
+                if (topics.hasOwnProperty(q.topic)) {
+                    topics[q.topic]++;
+                }
+            });
+
+            document.getElementById('totalQuestions').textContent = allQuestions.length;
+            document.getElementById('totalTopics').textContent = Object.keys(topics).filter(t => topics[t] > 0).length;
+            
+            document.getElementById('verbCount').textContent = `${topics['Verb Tenses & Forms']} questions`;
+            document.getElementById('agreementCount').textContent = `${topics['Subject-Verb Agreement']} questions`;
+            document.getElementById('punctuationCount').textContent = `${topics['Punctuation Rules']} questions`;
+            document.getElementById('structureCount').textContent = `${topics['Sentence Structure']} questions`;
+            document.getElementById('wordCount').textContent = `${topics['Word Choice & Usage']} questions`;
+            document.getElementById('modifierCount').textContent = `${topics['Modifiers & Placement']} questions`;
+        }
+
+        // Start topic-specific quiz
+        function startTopicQuiz(topic) {
+            currentTopic = topic;
+            const topicQuestions = allQuestions.filter(q => q.topic === topic);
+            
+            if (topicQuestions.length === 0) {
+                showMessage('No questions available for this topic yet!');
+                return;
+            }
+
+            currentGameQuestions = shuffleArray([...topicQuestions]);
+            currentGameMode = 'topic';
+            document.getElementById('gameMode').textContent = topic;
+            document.getElementById('totalGameQuestions').textContent = currentGameQuestions.length;
+            
+            startGameSession();
+        }
+
+        // Prompt for player name
+        function promptPlayerName(mode) {
+            const nameModal = document.createElement('div');
+            nameModal.className = 'fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-50 fade-in';
+            nameModal.innerHTML = `
+                <div class="glass-card rounded-3xl p-10 max-w-md mx-4 neon-glow slide-in">
+                    <div class="text-center mb-6">
+                        <div class="text-6xl mb-4">${mode === 'quick' ? '⚡' : '🏃‍♂️'}</div>
+                        <h3 class="text-3xl font-bold text-white mb-2">${mode === 'quick' ? 'Quick Game' : 'Marathon Mode'}</h3>
+                        <p class="text-white/70 text-lg">Enter your name for the Hall of Fame</p>
+                    </div>
+                    
+                    <form onsubmit="event.preventDefault(); submitPlayerName('${mode}');" class="space-y-6">
+                        <div>
+                            <label for="playerNameInput" class="block text-white font-medium mb-2">Your Name</label>
+                            <input 
+                                type="text" 
+                                id="playerNameInput" 
+                                placeholder="Enter your name..." 
+                                maxlength="20"
+                                required
+                                class="w-full px-4 py-3 rounded-xl bg-white/10 border-2 border-white/20 text-white placeholder-white/50 focus:outline-none focus:border-purple-400 transition-all"
+                            />
+                        </div>
+                        
+                        <div class="space-y-3">
+                            <button type="submit" class="w-full bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 text-white py-4 rounded-xl font-bold text-lg transition-all duration-300">
+                                Start Game 🚀
+                            </button>
+                            <button type="button" onclick="this.closest('.fixed').remove()" class="w-full glass-card hover:bg-white/10 text-white py-4 rounded-xl font-bold text-lg transition-all duration-300">
+                                Cancel
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            `;
+            document.body.appendChild(nameModal);
+            setTimeout(() => document.getElementById('playerNameInput').focus(), 100);
+        }
+
+        // Submit player name and start game
+        function submitPlayerName(mode) {
+            const nameInput = document.getElementById('playerNameInput');
+            playerName = nameInput.value.trim();
+            
+            if (!playerName) {
+                showMessage('Please enter your name!');
+                return;
+            }
+            
+            document.querySelectorAll('.fixed.inset-0').forEach(el => el.remove());
+            startGame(mode);
+        }
+
+        // Start mixed game
+        function startGame(mode) {
+            currentGameMode = mode;
+            currentTopic = null;
+            
+            if (allQuestions.length === 0) {
+                showMessage('No questions loaded yet. Please check your connection.');
+                return;
+            }
+
+            if (mode === 'quick') {
+                currentGameQuestions = shuffleArray([...allQuestions]).slice(0, Math.min(10, allQuestions.length));
+                document.getElementById('gameMode').textContent = '⚡ Quick Game';
+            } else {
+                currentGameQuestions = shuffleArray([...allQuestions]);
+                document.getElementById('gameMode').textContent = '🏃‍♂️ Marathon Mode';
+            }
+            
+            document.getElementById('totalGameQuestions').textContent = currentGameQuestions.length;
+            startGameSession();
+        }
+
+        // Start game session
+        function startGameSession() {
+            currentQuestionIndex = 0;
+            score = 0;
+            gameStartTime = Date.now();
+            hasAnswered = false;
+            
+            document.getElementById('homeScreen').classList.add('hidden');
+            document.getElementById('gameScreen').classList.remove('hidden');
+            document.getElementById('resultsScreen').classList.add('hidden');
+            
+            showQuestion();
+            startTimer();
+        }
+
+        // Show current question
+        function showQuestion() {
+            if (currentQuestionIndex >= currentGameQuestions.length) {
+                showResults();
+                return;
+            }
+
+            const question = currentGameQuestions[currentQuestionIndex];
+            hasAnswered = false;
+            questionStartTime = Date.now();
+
+            // Update UI
+            document.getElementById('currentQuestion').textContent = currentQuestionIndex + 1;
+            document.getElementById('currentScore').textContent = score;
+            document.getElementById('questionTopic').textContent = question.topic;
+            document.getElementById('questionText').textContent = question.question;
+            document.getElementById('explanationText').textContent = question.explanation;
+
+            // Update progress bar
+            const progress = (currentQuestionIndex / currentGameQuestions.length) * 100;
+            document.getElementById('progressBar').style.width = progress + '%';
+
+            // Setup options
+            const labels = ['A', 'B', 'C', 'D'];
+            for (let i = 0; i < 4; i++) {
+                const button = document.getElementById(`option${i}`);
+                const label = button.querySelector('span:first-child');
+                const text = button.querySelector('span:last-child');
+                
+                label.textContent = `${labels[i]})`;
+                text.textContent = question.options[i] || '';
+                
+                button.className = 'option-btn glass-card hover:bg-white/20 border-2 border-white/30 rounded-2xl p-6 text-left';
+                button.onclick = () => selectAnswer(i);
+                button.disabled = false;
+            }
+
+            // Hide explanation and next button
+            document.getElementById('explanationSection').classList.add('hidden');
+            document.getElementById('nextButton').classList.add('hidden');
+        }
+
+        // Handle answer selection
+        function selectAnswer(selectedIndex) {
+            if (hasAnswered) return;
+            
+            hasAnswered = true;
+            const question = currentGameQuestions[currentQuestionIndex];
+            const isCorrect = selectedIndex === question.correct;
+
+            if (isCorrect) {
+                score++;
+                const scoreElement = document.getElementById('currentScore');
+                scoreElement.textContent = score;
+                scoreElement.classList.add('score-pop');
+                setTimeout(() => scoreElement.classList.remove('score-pop'), 500);
+            }
+
+            // Update button styles
+            for (let i = 0; i < 4; i++) {
+                const button = document.getElementById(`option${i}`);
+                button.disabled = true;
+                button.onclick = null;
+                
+                if (i === question.correct) {
+                    button.className = 'option-btn correct-answer rounded-2xl p-6 text-left';
+                    button.querySelector('span:first-child').textContent = '✓';
+                } else if (i === selectedIndex && !isCorrect) {
+                    button.className = 'option-btn wrong-answer rounded-2xl p-6 text-left';
+                    button.querySelector('span:first-child').textContent = '✗';
+                } else {
+                    button.className = 'option-btn glass-card border-2 border-white/10 rounded-2xl p-6 text-left opacity-40';
+                }
+            }
+
+            // Show explanation and next button
+            document.getElementById('explanationSection').classList.remove('hidden');
+            document.getElementById('nextButton').classList.remove('hidden');
+            document.getElementById('nextButton').onclick = nextQuestion;
+        }
+
+        // Move to next question
+        function nextQuestion() {
+            currentQuestionIndex++;
+            showQuestion();
+        }
+
+        // Timer functionality
+        function startTimer() {
+            if (timerInterval) clearInterval(timerInterval);
+            
+            timerInterval = setInterval(() => {
+                const elapsed = Math.floor((Date.now() - gameStartTime) / 1000);
+                const minutes = Math.floor(elapsed / 60);
+                const seconds = elapsed % 60;
+                document.getElementById('timeElapsed').textContent = 
+                    `${minutes}:${seconds.toString().padStart(2, '0')}`;
+            }, 1000);
+        }
+
+        // Show results
+        function showResults() {
+            if (timerInterval) clearInterval(timerInterval);
+            
+            const gameTime = Math.floor((Date.now() - gameStartTime) / 1000);
+            const percentage = Math.round((score / currentGameQuestions.length) * 100);
+            
+            // Update results display
+            document.getElementById('finalScore').textContent = score;
+            document.getElementById('finalTotal').textContent = currentGameQuestions.length;
+            document.getElementById('finalPercentage').textContent = percentage + '%';
+            document.getElementById('finalTime').textContent = formatTime(gameTime);
+
+            // Set emoji and messages
+            let emoji, title, message;
+            if (percentage >= 90) {
+                emoji = '🏆';
+                title = 'Outstanding!';
+                message = 'You\'re a grammar master! Incredible performance!';
+            } else if (percentage >= 80) {
+                emoji = '🎉';
+                title = 'Excellent Work!';
+                message = 'Great job! You have a solid understanding of English grammar.';
+            } else if (percentage >= 70) {
+                emoji = '👏';
+                title = 'Well Done!';
+                message = 'Good effort! Keep practicing to improve your grammar skills.';
+            } else if (percentage >= 60) {
+                emoji = '📚';
+                title = 'Keep Learning!';
+                message = 'You\'re on the right track. Review the explanations!';
+            } else {
+                emoji = '💪';
+                title = 'Keep Trying!';
+                message = 'Don\'t give up! Practice makes perfect!';
+            }
+
+            document.getElementById('resultEmoji').textContent = emoji;
+            document.getElementById('resultTitle').textContent = title;
+            document.getElementById('resultSubtitle').textContent = 
+                `You've completed ${currentTopic || (currentGameMode === 'quick' ? 'Quick Game' : 'Marathon Mode')}`;
+            document.getElementById('performanceMessage').textContent = message;
+
+            // Save to leaderboard
+            if (!currentTopic) {
+                saveScore(currentGameMode, score, currentGameQuestions.length, percentage, gameTime);
+            }
+
+            // Show results screen
+            document.getElementById('gameScreen').classList.add('hidden');
+            document.getElementById('resultsScreen').classList.remove('hidden');
+        }
+
+        // Save score to leaderboard
+        function saveScore(mode, score, total, percentage, time) {
+            const scores = JSON.parse(localStorage.getItem(`${mode}Scores`) || '[]');
+            
+            scores.push({
+                name: playerName || 'Anonymous',
+                score: score,
+                total: total,
+                percentage: percentage,
+                time: time,
+                date: new Date().toLocaleDateString()
+            });
+
+            scores.sort((a, b) => {
+                if (b.percentage !== a.percentage) return b.percentage - a.percentage;
+                return a.time - b.time;
+            });
+            scores.splice(10);
+
+            localStorage.setItem(`${mode}Scores`, JSON.stringify(scores));
+            loadLeaderboards();
+        }
+
+        // Load leaderboards
+        function loadLeaderboards() {
+            const quickScores = JSON.parse(localStorage.getItem('quickScores') || '[]');
+            const marathonScores = JSON.parse(localStorage.getItem('marathonScores') || '[]');
+
+            updateLeaderboard('quickLeaderboard', quickScores);
+            updateLeaderboard('marathonLeaderboard', marathonScores);
+        }
+
+        // Update leaderboard display with podium
+        function updateLeaderboard(elementId, scores) {
+            const element = document.getElementById(elementId);
+            
+            if (scores.length === 0) {
+                element.innerHTML = '<div class="text-white/70 italic text-sm text-center py-4">No champions yet - be the first!</div>';
+                return;
+            }
+
+            let html = '';
+            
+            // Podium for top 3
+            if (scores.length >= 1) {
+                html += '<div class="mb-6">';
+                html += '<div class="flex items-end justify-center gap-4 mb-4">';
+                
+                // 2nd Place (Left)
+                if (scores.length >= 2) {
+                    html += `
+                        <div class="flex-1 text-center">
+                            <div class="bg-gradient-to-b from-gray-300 to-gray-400 rounded-t-2xl p-4 mb-2" style="height: 100px;">
+                                <div class="text-4xl mb-2">🥈</div>
+                                <div class="text-white font-bold text-sm truncate">${scores[1].name}</div>
+                                <div class="text-white/90 text-xs">${scores[1].percentage}%</div>
+                                <div class="text-white/70 text-xs">⏱️ ${formatTime(scores[1].time)}</div>
+                            </div>
+                            <div class="bg-gray-400/50 rounded-b-xl py-2">
+                                <div class="text-white font-bold text-xl">2</div>
+                            </div>
+                        </div>
+                    `;
+                }
+                
+                // 1st Place (Center - Tallest)
+                html += `
+                    <div class="flex-1 text-center">
+                        <div class="bg-gradient-to-b from-yellow-300 to-yellow-500 rounded-t-2xl p-4 mb-2" style="height: 140px;">
+                            <div class="text-5xl mb-2">🥇</div>
+                            <div class="text-white font-bold text-base truncate">${scores[0].name}</div>
+                            <div class="text-white/90 text-sm">${scores[0].percentage}%</div>
+                            <div class="text-white/80 text-xs">${scores[0].score}/${scores[0].total}</div>
+                            <div class="text-white/70 text-xs">⏱️ ${formatTime(scores[0].time)}</div>
+                        </div>
+                        <div class="bg-yellow-500/50 rounded-b-xl py-2">
+                            <div class="text-white font-bold text-2xl">1</div>
+                        </div>
+                    </div>
+                `;
+                
+                // 3rd Place (Right)
+                if (scores.length >= 3) {
+                    html += `
+                        <div class="flex-1 text-center">
+                            <div class="bg-gradient-to-b from-orange-300 to-orange-500 rounded-t-2xl p-4 mb-2" style="height: 80px;">
+                                <div class="text-3xl mb-2">🥉</div>
+                                <div class="text-white font-bold text-sm truncate">${scores[2].name}</div>
+                                <div class="text-white/90 text-xs">${scores[2].percentage}%</div>
+                                <div class="text-white/70 text-xs">⏱️ ${formatTime(scores[2].time)}</div>
+                            </div>
+                            <div class="bg-orange-500/50 rounded-b-xl py-2">
+                                <div class="text-white font-bold text-xl">3</div>
+                            </div>
+                        </div>
+                    `;
+                }
+                
+                html += '</div>';
+                html += '</div>';
+            }
+            
+            // Remaining players (4th onwards)
+            if (scores.length > 3) {
+                html += '<div class="space-y-2">';
+                for (let i = 3; i < scores.length; i++) {
+                    html += `
+                        <div class="flex justify-between items-center bg-white/10 rounded-xl p-3 backdrop-blur">
+                            <div class="flex items-center gap-3 flex-1 min-w-0">
+                                <span class="text-white/70 font-bold text-sm">#${i + 1}</span>
+                                <span class="text-white font-medium truncate">${scores[i].name}</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="text-white/90 text-sm font-bold">${scores[i].percentage}%</span>
+                                <span class="text-white/70 text-xs">⏱️ ${formatTime(scores[i].time)}</span>
+                            </div>
+                        </div>
+                    `;
+                }
+                html += '</div>';
+            }
+            
+            element.innerHTML = html;
+        }
+
+        // Retry quiz
+        function retryQuiz() {
+            if (currentTopic) {
+                startTopicQuiz(currentTopic);
+            } else {
+                startGame(currentGameMode);
+            }
+        }
+
+        // Confirm exit
+        function confirmExit() {
+            const exitCard = document.createElement('div');
+            exitCard.className = 'fixed inset-0 bg-black/50 flex items-center justify-center z-50 fade-in';
+            exitCard.innerHTML = `
+                <div class="glass-card rounded-3xl p-10 max-w-md neon-glow slide-in">
+                    <h3 class="text-3xl font-bold text-white mb-4 text-center">Exit Game?</h3>
+                    <p class="text-white/80 text-lg mb-8 text-center">Your progress will be lost</p>
+                    <div class="space-y-4">
+                        <button onclick="goHome()" class="w-full bg-gradient-to-r from-red-500 to-pink-500 text-white py-4 rounded-xl font-bold text-lg">
+                            Yes, Exit
+                        </button>
+                        <button onclick="this.closest('.fixed').remove()" class="w-full glass-card text-white py-4 rounded-xl font-bold text-lg">
+                            Continue Playing
+                        </button>
+                    </div>
+                </div>
+            `;
+            document.body.appendChild(exitCard);
+        }
+
+        // Go home
+        function goHome() {
+            if (timerInterval) clearInterval(timerInterval);
+            document.getElementById('homeScreen').classList.remove('hidden');
+            document.getElementById('gameScreen').classList.add('hidden');
+            document.getElementById('resultsScreen').classList.add('hidden');
+            document.getElementById('feedbackScreen').classList.add('hidden');
+            document.querySelectorAll('.fixed.inset-0').forEach(el => el.remove());
+        }
+
+        // Utility functions
+        function shuffleArray(array) {
+            const shuffled = [...array];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
+
+        function formatTime(seconds) {
+            const mins = Math.floor(seconds / 60);
+            const secs = seconds % 60;
+            return `${mins}:${secs.toString().padStart(2, '0')}`;
+        }
+
+        function showMessage(msg) {
+            const toast = document.createElement('div');
+            toast.className = 'fixed top-20 right-4 glass-card px-6 py-4 rounded-2xl text-white font-medium neon-glow z-50 slide-in';
+            toast.textContent = msg;
+            document.body.appendChild(toast);
+            setTimeout(() => toast.remove(), 3000);
+        }
+
+        // Show Feedback screen
+        function showFeedback() {
+            document.getElementById('homeScreen').classList.add('hidden');
+            document.getElementById('feedbackScreen').classList.remove('hidden');
+        }
+
+        // Set rating
+        let selectedRating = 0;
+        function setRating(rating) {
+            selectedRating = rating;
+            const stars = document.querySelectorAll('.rating-star');
+            const ratingText = document.getElementById('ratingText');
+            
+            stars.forEach((star, index) => {
+                if (index < rating) {
+                    star.style.opacity = '1';
+                    star.style.transform = 'scale(1.1)';
+                } else {
+                    star.style.opacity = '0.4';
+                    star.style.transform = 'scale(1)';
+                }
+            });
+            
+            const messages = [
+                '',
+                '⭐ Poor - Help us improve!',
+                '⭐⭐ Fair - We can do better',
+                '⭐⭐⭐ Good - Thanks!',
+                '⭐⭐⭐⭐ Great - Awesome!',
+                '⭐⭐⭐⭐⭐ Perfect - You rock!'
+            ];
+            ratingText.textContent = messages[rating];
+            ratingText.classList.add('score-pop');
+            setTimeout(() => ratingText.classList.remove('score-pop'), 500);
+        }
+
+        // Submit feedback
+        async function submitFeedback(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('feedbackName').value.trim();
+            const email = document.getElementById('feedbackEmail').value.trim();
+            const type = document.getElementById('feedbackType').value;
+            const message = document.getElementById('feedbackMessage').value.trim();
+            
+            if (!message) {
+                showMessage('Please enter your feedback message!');
+                return;
+            }
+            
+            if (selectedRating === 0) {
+                showMessage('Please rate your experience first!');
+                return;
+            }
+            
+            const feedback = {
+                name: name || 'Anonymous',
+                email: email || 'Not provided',
+                type: type,
+                rating: selectedRating,
+                message: message,
+                timestamp: new Date().toISOString(),
+                date: new Date().toLocaleDateString()
+            };
+            
+            // Save to localStorage
+            const feedbacks = JSON.parse(localStorage.getItem('feedbacks') || '[]');
+            feedbacks.push(feedback);
+            localStorage.setItem('feedbacks', JSON.stringify(feedbacks));
+            
+            // Show success message
+            showSuccessMessage();
+            
+            // Reset form
+            document.getElementById('feedbackName').value = '';
+            document.getElementById('feedbackEmail').value = '';
+            document.getElementById('feedbackMessage').value = '';
+            document.getElementById('feedbackType').value = 'general';
+            selectedRating = 0;
+            
+            const stars = document.querySelectorAll('.rating-star');
+            stars.forEach(star => {
+                star.style.opacity = '0.4';
+                star.style.transform = 'scale(1)';
+            });
+            document.getElementById('ratingText').textContent = 'Tap stars to rate';
+            
+            // Go back home after 2 seconds
+            setTimeout(() => goHome(), 2000);
+        }
+
+        // Show success message
+        function showSuccessMessage() {
+            const successModal = document.createElement('div');
+            successModal.className = 'fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-50 fade-in';
+            successModal.innerHTML = `
+                <div class="glass-card rounded-3xl p-10 max-w-md mx-4 neon-glow slide-in text-center">
+                    <div class="text-8xl mb-6 floating">🎉</div>
+                    <h3 class="text-4xl font-bold text-white mb-4">Thank You!</h3>
+                    <p class="text-white/90 text-xl mb-6">Your feedback has been received!</p>
+                    <p class="text-white/70 text-lg">We truly appreciate your input and will use it to make GrammarBlitz even better! ❤️</p>
+                </div>
+            `;
+            document.body.appendChild(successModal);
+            setTimeout(() => successModal.remove(), 2000);
+        }
+
+        // Show About modal
+        function showAbout() {
+            // Calculate statistics
+            const quickScores = JSON.parse(localStorage.getItem('quickScores') || '[]');
+            const marathonScores = JSON.parse(localStorage.getItem('marathonScores') || '[]');
+            const allScores = [...quickScores, ...marathonScores];
+            
+            const totalGames = allScores.length;
+            const totalQuestionsAnswered = allScores.reduce((sum, s) => sum + s.total, 0);
+            const averageScore = allScores.length > 0 
+                ? Math.round(allScores.reduce((sum, s) => sum + s.percentage, 0) / allScores.length) 
+                : 0;
+            const bestScore = allScores.length > 0 
+                ? Math.max(...allScores.map(s => s.percentage)) 
+                : 0;
+            
+            const aboutModal = document.createElement('div');
+            aboutModal.className = 'fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-50 fade-in overflow-y-auto p-4';
+            aboutModal.innerHTML = `
+                <div class="glass-card rounded-3xl p-8 max-w-3xl w-full my-8 neon-glow slide-in max-h-[90vh] overflow-y-auto">
+                    <!-- Header -->
+                    <div class="flex justify-between items-center mb-6">
+                        <button onclick="this.closest('.fixed').remove()" class="glass-card px-4 py-2 rounded-xl hover:bg-white/20 transition-all duration-300 font-medium text-white">
+                            ← Back
+                        </button>
+                        <h3 class="text-2xl font-bold text-white flex items-center gap-2">
+                            ℹ️ About
+                        </h3>
+                        <div style="width: 80px;"></div>
+                    </div>
+
+                    <!-- App Title Card -->
+                    <div class="glass-card rounded-2xl p-6 mb-4 text-center">
+                        <div class="text-6xl mb-3 floating">📚</div>
+                        <h4 class="text-3xl font-bold text-white mb-2">GrammarBlitz</h4>
+                        <p class="text-yellow-300 font-medium">Version 1.0</p>
+                    </div>
+
+                    <!-- Key Features -->
+                    <div class="glass-card rounded-2xl p-6 mb-4">
+                        <h5 class="text-xl font-bold text-white mb-4 flex items-center gap-2">
+                            ⭐ Key Features
+                        </h5>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="glass-card rounded-xl p-4 text-center">
+                                <div class="text-3xl mb-2" style="color: #ff6b6b;">🎮</div>
+                                <h6 class="text-white font-bold text-sm mb-1">Quick Game Mode</h6>
+                                <p class="text-white/70 text-xs">Fast 10-question rounds</p>
+                            </div>
+                            <div class="glass-card rounded-xl p-4 text-center">
+                                <div class="text-3xl mb-2" style="color: #6c5ce7;">🏃‍♂️</div>
+                                <h6 class="text-white font-bold text-sm mb-1">Grammar Marathon</h6>
+                                <p class="text-white/70 text-xs">All questions challenge</p>
+                            </div>
+                            <div class="glass-card rounded-xl p-4 text-center">
+                                <div class="text-3xl mb-2" style="color: #ffd93d;">🏆</div>
+                                <h6 class="text-white font-bold text-sm mb-1">Leaderboards</h6>
+                                <p class="text-white/70 text-xs">Compete with players</p>
+                            </div>
+                            <div class="glass-card rounded-xl p-4 text-center">
+                                <div class="text-3xl mb-2" style="color: #00cec9;">🎯</div>
+                                <h6 class="text-white font-bold text-sm mb-1">Topic Practice</h6>
+                                <p class="text-white/70 text-xs">Focus on specific areas</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Grammar Topics -->
+                    <div class="glass-card rounded-2xl p-6 mb-4">
+                        <h5 class="text-xl font-bold text-white mb-4 flex items-center gap-2">
+                            📖 Grammar Topics
+                        </h5>
+                        <div class="grid md:grid-cols-2 gap-3 text-white/80">
+                            <div class="flex items-center gap-2">
+                                <span class="text-green-400">✓</span>
+                                <span class="text-sm">Verb tenses & forms</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="text-green-400">✓</span>
+                                <span class="text-sm">Common mistakes</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="text-green-400">✓</span>
+                                <span class="text-sm">Subject-verb agreement</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="text-green-400">✓</span>
+                                <span class="text-sm">Sentence structure</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="text-green-400">✓</span>
+                                <span class="text-sm">Punctuation rules</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="text-green-400">✓</span>
+                                <span class="text-sm">Word choice & usage</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- App Statistics -->
+                    <div class="glass-card rounded-2xl p-6 mb-4">
+                        <h5 class="text-xl font-bold text-white mb-4 flex items-center gap-2">
+                            📊 Your Statistics
+                        </h5>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <div class="text-center">
+                                <h6 class="text-3xl font-bold text-yellow-300 mb-1">${totalGames}</h6>
+                                <small class="text-white/70 text-xs">Games Played</small>
+                            </div>
+                            <div class="text-center">
+                                <h6 class="text-3xl font-bold text-yellow-300 mb-1">${totalQuestionsAnswered}</h6>
+                                <small class="text-white/70 text-xs">Questions Answered</small>
+                            </div>
+                            <div class="text-center">
+                                <h6 class="text-3xl font-bold text-yellow-300 mb-1">${averageScore}%</h6>
+                                <small class="text-white/70 text-xs">Average Score</small>
+                            </div>
+                            <div class="text-center">
+                                <h6 class="text-3xl font-bold text-yellow-300 mb-1">${bestScore}%</h6>
+                                <small class="text-white/70 text-xs">Best Score</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Copyright & Licenses -->
+                    <div class="glass-card rounded-2xl p-6 mb-4">
+                        <h5 class="text-xl font-bold text-white mb-4 flex items-center gap-2">
+                            ⚖️ Copyright & Licenses
+                        </h5>
+                        <div class="text-yellow-300 space-y-3 text-sm">
+                            <p class="font-bold">© 2024 GrammarBlitz. All rights reserved.</p>
+                            <p class="text-xs text-white/70">This application and its content are protected by copyright law. Unauthorized reproduction or distribution is prohibited.</p>
+                            
+                            <div class="mt-4">
+                                <h6 class="text-white font-bold mb-2">Third-Party Licenses:</h6>
+                                <ul class="space-y-1 text-xs text-white/80">
+                                    <li>• <strong>Tailwind CSS</strong> - MIT License</li>
+                                    <li>• <strong>JSONBin.io</strong> - API Service</li>
+                                    <li>• <strong>Web APIs</strong> - W3C Standard</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="mt-4">
+                                <h6 class="text-white font-bold mb-2">Privacy & Terms:</h6>
+                                <div class="text-xs text-white/80 space-y-1">
+                                    <p>• All game data is stored locally on your device</p>
+                                    <p>• No personal information is collected or transmitted</p>
+                                    <p>• Feedback submissions are optional and anonymous</p>
+                                    <p>• This app is provided "as is" without warranties</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Developer -->
+                    <div class="glass-card rounded-2xl p-6">
+                        <h5 class="text-xl font-bold text-white mb-4 flex items-center gap-2">
+                            💻 Developer
+                        </h5>
+                        <div class="text-center text-yellow-300">
+                            <p class="font-bold text-lg">Arnold M. Narte</p>
+                            <p class="text-white/80 mt-2">Built with ❤️ for grammar enthusiasts</p>
+                            <p class="text-xs text-white/60 mt-2">Powered by modern web technologies</p>
+                        </div>
+                    </div>
+
+                    <!-- Close Button -->
+                    <button onclick="this.closest('.fixed').remove()" class="w-full mt-6 bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 text-white py-4 rounded-2xl font-bold text-lg transition-all duration-300 neon-glow">
+                        Let's Start Learning! 🚀
+                    </button>
+                </div>
+            `;
+            document.body.appendChild(aboutModal);
+        }
+    </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9acb9c97d731e2f5',t:'MTc2NTUyNTYyNS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
